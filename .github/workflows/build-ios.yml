@@ -10,6 +10,12 @@ jobs:
     runs-on: macos-latest
 
     steps:
+      - name: Проверка файлов
+        run: |
+          pwd
+          ls -la
+          ls -la ios/
+       
       - name: Скачивание кода
         uses: actions/checkout@v4
 
