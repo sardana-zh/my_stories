@@ -11,8 +11,7 @@ jobs:
 
     steps:
       - name: Проверка файлов
-        run: |
-          pwd
+        run: |          
           ls -la
           ls -la ios/
        
